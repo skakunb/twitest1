@@ -1,0 +1,24 @@
+{
+  "accuracy": 0.9224081364829396,
+  "macro_f1": 0.9220999253966607,
+  "macro_precision": 0.9252869727659784,
+  "macro_recall": 0.9205168552379188,
+  "confusion_matrix": [
+    [
+      2144,
+      39,
+      47
+    ],
+    [
+      130,
+      1629,
+      46
+    ],
+    [
+      133,
+      78,
+      1850
+    ]
+  ],
+  "class_report": "              precision    recall  f1-score   support\n\n    negative      0.891     0.961     0.925      2230\n     neutral      0.933     0.902     0.917      1805\n    positive      0.952     0.898     0.924      2061\n\n    accuracy                          0.922      6096\n   macro avg      0.925     0.921     0.922      6096\nweighted avg      0.924     0.922     0.922      6096\n"
+}

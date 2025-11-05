@@ -1,0 +1,54 @@
+{
+  "1_cores": {
+    "cpu_cores": 1,
+    "cpu_percent_before": 3.1,
+    "ram_before_mb": 10793.230336,
+    "single_avg_ms": 26.1542,
+    "single_p95_ms": 27.85375,
+    "batch_avg_ms": 737.8248000000001,
+    "batch_p95_ms": 746.7161,
+    "parallel_throughput_rps": 36.60689376954049,
+    "parallel_mean_ms": 26.61766666666667,
+    "cpu_percent_after": 0.8,
+    "ram_after_mb": 10791.313408
+  },
+  "2_cores": {
+    "cpu_cores": 2,
+    "cpu_percent_before": 0.5,
+    "ram_before_mb": 10791.313408,
+    "single_avg_ms": 26.235133333333334,
+    "single_p95_ms": 28.030049999999996,
+    "batch_avg_ms": 742.7842,
+    "batch_p95_ms": 768.3354,
+    "parallel_throughput_rps": 38.51077317568289,
+    "parallel_mean_ms": 50.97933333333334,
+    "cpu_percent_after": 1.3,
+    "ram_after_mb": 10794.307584
+  },
+  "4_cores": {
+    "cpu_cores": 4,
+    "cpu_percent_before": 1.2,
+    "ram_before_mb": 10794.307584,
+    "single_avg_ms": 26.311899999999998,
+    "single_p95_ms": 27.409499999999998,
+    "batch_avg_ms": 747.7380999999999,
+    "batch_p95_ms": 779.1341499999999,
+    "parallel_throughput_rps": 38.4178136576038,
+    "parallel_mean_ms": 101.75750505050506,
+    "cpu_percent_after": 0.7,
+    "ram_after_mb": 10796.376064
+  },
+  "8_cores": {
+    "cpu_cores": 8,
+    "cpu_percent_before": 0.6,
+    "ram_before_mb": 10796.376064,
+    "single_avg_ms": 26.128466666666665,
+    "single_p95_ms": 27.006600000000002,
+    "batch_avg_ms": 737.829,
+    "batch_p95_ms": 745.28035,
+    "parallel_throughput_rps": 38.851591401370726,
+    "parallel_mean_ms": 197.70025252525252,
+    "cpu_percent_after": 0.7,
+    "ram_after_mb": 10798.092288
+  }
+}
